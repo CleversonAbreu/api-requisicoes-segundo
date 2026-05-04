@@ -1,0 +1,5 @@
+{
+    "dependencies": {
+        "express": "ˆ5.2.1"
+    }
+}
